@@ -301,6 +301,7 @@
     <Image Include="small.ico" />
   </ItemGroup>
   <ItemGroup>
+    <None Include="ClassDiagram.cd" />
     <None Include="ico1.bin" />
   </ItemGroup>
   <ItemGroup>
